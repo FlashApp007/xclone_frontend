@@ -19,14 +19,16 @@ function HomePage() {
   const postIds = useMemo(() => {
     const seen = new Set<number>();
     return (
+      console.log("+++++++++++++++++++", data),
       data?.pages.flatMap((page) =>
-        page.posts.filter((id) => {
-          if (seen.has(id)) return false;
-          seen.add(id);
+        page?.posts?.filter((id) => {
+          // if (seen.has(id)) return false;
+          // seen.add(id);
           return true;
         })
       ) ?? []
     );
+   
   }, [data]);
 
   useEffect(() => {

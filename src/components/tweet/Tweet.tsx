@@ -59,7 +59,7 @@ function Tweet({
       navigate("/tweet/" + postId);
     }
   };
-
+console.log("post", post);
   return (
     <>
       {post && (

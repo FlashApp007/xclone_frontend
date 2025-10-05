@@ -54,7 +54,7 @@ function Feed({
     </div>
   );
 }
-
+console.log("postIdsArray", postIdsArray);
   return (
     <div className="w-full flex flex-col">
           <div
@@ -67,7 +67,7 @@ function Feed({
               <AnimatePresence mode="popLayout">
                 {postIdsArray.map((id) => (
                   <motion.div
-                    key={id}
+                    key={id._id}
                     {...fadeInFeedMotionProps}
                     layout="position"
                   >

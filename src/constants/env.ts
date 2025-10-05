@@ -1,2 +1,2 @@
-export const API_URL = import.meta.env.VITE_API_URL;
-export const GOOGLE_CLIENT_ID = import.meta.env.VITE_GOOGLE_CLIENT_ID;
+export const API_URL = "http://localhost:8080";
+export const GOOGLE_CLIENT_ID = "484212365712-5nuq1speku2snhpi5i51qqla9g17sbn6.apps.googleusercontent.com"

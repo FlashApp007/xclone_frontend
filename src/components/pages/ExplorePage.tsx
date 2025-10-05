@@ -34,7 +34,7 @@ function ExplorePage() {
     const seen = new Set<number>();
     return (
       data?.pages.flatMap((page) =>
-        page.users.filter((id) => {
+        page?.users?.filter((id) => {
           if (seen.has(id)) return false;
           seen.add(id);
           return true;

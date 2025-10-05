@@ -27,7 +27,7 @@ function ProfilePage() {
     const seen = new Set<number>();
     return (
       data?.pages.flatMap((page) =>
-        page.posts.filter((id) => {
+        page?.posts?.filter((id) => {
           if (seen.has(id)) return false;
           seen.add(id);
           return true;
